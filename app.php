@@ -7,6 +7,8 @@ use function ZealPHP\elog;
 
 $app = App::init('0.0.0.0', 8080);
 
+App::superglobals(false);
+
 # Define routes here
 
 $app->route('/hello/{name}', function ($name) {
